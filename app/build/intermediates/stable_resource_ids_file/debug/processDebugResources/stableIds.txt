@@ -1,0 +1,1 @@
+com.portal.launcher:string/lock_description = 0x7f010000

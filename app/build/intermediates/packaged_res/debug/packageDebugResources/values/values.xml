@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_description">Allows Portal to lock the screen on double tap. Does not read screen content.</string>
+</resources>
